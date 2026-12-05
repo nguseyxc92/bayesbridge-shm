@@ -79,7 +79,7 @@ The Alveo Vecchio C3sx span is described in the cited source as unaffected by th
 
 Tonelli, D., Rossi, F., Brighenti, F., Verzobio, A., Bonelli, A., and Zonta, D. (2023). Prestressed concrete bridge tested to failure: the Alveo Vecchio viaduct case study. *Journal of Civil Structural Health Monitoring*, 13(4–5), 873–899. https://doi.org/10.1007/s13349-022-00633-w
 
-Please cite the associated SHMII-14 paper when its final bibliographic details become available.
+...SHMII-14 paper will be cite when its final bibliographic details become available.
 
 ## Licensing
 
