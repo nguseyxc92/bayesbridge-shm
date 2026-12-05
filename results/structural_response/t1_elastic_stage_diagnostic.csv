@@ -1,0 +1,13 @@
+measurement,location,phase,total_load_kN,absolute_TC_value,unit,response_per_total_kN,reference_line_prediction,reference_line_error_percent,interpretation
+deflection,midspan,P1,1200.0,6.287,mm,0.005239166666666666,,,P1-P2 reported elastic-stage observations
+deflection,midspan,P2,2400.0,15.91,mm,0.006629166666666667,,,P1-P2 reported elastic-stage observations
+deflection,midspan,P3,4800.0,73.29,mm,0.015268750000000001,30.4856,140.40858634896477,P3 post-first-crack observation for T1; not used for elastic calibration; extrapolation shown only to illustrate loss of elastic-model validity
+concrete_strain,bottom_midspan,P1,1200.0,53.6,microstrain,0.04466666666666667,,,P1-P2 reported elastic-stage observations
+concrete_strain,bottom_midspan,P2,2400.0,171.2,microstrain,0.07133333333333333,,,P1-P2 reported elastic-stage observations
+concrete_strain,bottom_midspan,P3,4800.0,1436.0,microstrain,0.2991666666666667,316.8,353.2828282828283,P3 post-first-crack observation for T1; not used for elastic calibration; extrapolation shown only to illustrate loss of elastic-model validity
+bearing_crushing,abutment,P1,1200.0,0.279,mm,0.0002325,,,P1-P2 reported elastic-stage observations
+bearing_crushing,abutment,P2,2400.0,0.7869,mm,0.00032787500000000004,,,P1-P2 reported elastic-stage observations
+bearing_crushing,abutment,P3,4800.0,3.329,mm,0.0006935416666666667,1.4822400000000002,124.59250863557855,P3 post-first-crack observation for T1; not used for elastic calibration; extrapolation shown only to illustrate loss of elastic-model validity
+bearing_crushing,pier,P1,1200.0,0.4402,mm,0.0003668333333333333,,,P1-P2 reported elastic-stage observations
+bearing_crushing,pier,P2,2400.0,1.024,mm,0.00042666666666666667,,,P1-P2 reported elastic-stage observations
+bearing_crushing,pier,P3,4800.0,3.687,mm,0.0007681249999999999,1.9905599999999999,85.22425850012057,P3 post-first-crack observation for T1; not used for elastic calibration; extrapolation shown only to illustrate loss of elastic-model validity

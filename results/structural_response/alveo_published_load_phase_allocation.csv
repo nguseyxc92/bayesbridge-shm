@@ -1,0 +1,6 @@
+phase,total_load_kN,number_of_girders,nominal_load_per_girder_kN,allocation_basis,longitudinal_footprint_status,note
+P1,1200.0,4,300.0,equal distribution explicitly reported by source,not reconstructed,published phase total
+P2,2400.0,4,600.0,equal distribution explicitly reported by source,not reconstructed,published phase total
+P3,4800.0,4,1200.0,equal distribution explicitly reported by source,not reconstructed,published phase total
+P4,7200.0,4,1800.0,equal distribution explicitly reported by source,not reconstructed,published phase total
+P5_actual_stop,9300.0,4,2325.0,equal distribution explicitly reported by source,not reconstructed,actual stopped load; 9600 kN was planned

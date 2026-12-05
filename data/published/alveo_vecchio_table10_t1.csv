@@ -1,0 +1,13 @@
+phase,total_applied_load_kN,measurement,location,unit,non_temperature_compensated,temperature_compensated,source_table,source_page,source_doi
+P1,1200,deflection,midspan,mm,-6.287,-6.287,Table 10,889,10.1007/s13349-022-00633-w
+P2,2400,deflection,midspan,mm,-15.60,-15.91,Table 10,889,10.1007/s13349-022-00633-w
+P3,4800,deflection,midspan,mm,-72.87,-73.29,Table 10,889,10.1007/s13349-022-00633-w
+P1,1200,concrete_strain,bottom_midspan,microstrain,48.40,53.60,Table 10,889,10.1007/s13349-022-00633-w
+P2,2400,concrete_strain,bottom_midspan,microstrain,178.8,171.2,Table 10,889,10.1007/s13349-022-00633-w
+P3,4800,concrete_strain,bottom_midspan,microstrain,1445,1436,Table 10,889,10.1007/s13349-022-00633-w
+P1,1200,bearing_crushing,abutment,mm,-0.2998,-0.2790,Table 10,889,10.1007/s13349-022-00633-w
+P2,2400,bearing_crushing,abutment,mm,-0.7692,-0.7869,Table 10,889,10.1007/s13349-022-00633-w
+P3,4800,bearing_crushing,abutment,mm,-3.291,-3.329,Table 10,889,10.1007/s13349-022-00633-w
+P1,1200,bearing_crushing,pier,mm,-0.4471,-0.4402,Table 10,889,10.1007/s13349-022-00633-w
+P2,2400,bearing_crushing,pier,mm,-1.030,-1.024,Table 10,889,10.1007/s13349-022-00633-w
+P3,4800,bearing_crushing,pier,mm,-3.667,-3.687,Table 10,889,10.1007/s13349-022-00633-w

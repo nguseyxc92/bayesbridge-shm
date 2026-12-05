@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated SHMII-14 paper when its bibliographic details become available."
+title: "Physics-Based Bayesian Fusion of Heterogeneous Monitoring Data for Reliability Updating of Deteriorating Concrete Bridges"
+authors:
+  - family-names: Mekonnen
+    given-names: Neguse Solomon
+  - family-names: Shibeshi
+    given-names: Elsa Tareke
+  - family-names: Legesse
+    given-names: Wondesen Tsegaye
+type: software
+license: MIT

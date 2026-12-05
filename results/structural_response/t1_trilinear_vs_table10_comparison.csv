@@ -1,0 +1,6 @@
+phase,total_load_kN,trilinear_deflection_mm,table10_tc_deflection_mm,difference_model_minus_table10_mm,comparison_status
+P1,1200.0,9.110926,6.287,2.823926,descriptive only; trilinear fit is source-derived
+P2,2400.0,18.221851,15.91,2.311851,descriptive only; trilinear fit is source-derived
+P3,4800.0,70.832792,73.29,-2.457208,descriptive only; trilinear fit is source-derived
+P4,7200.0,171.58846,,,no matching Table 10 value transcribed
+P5_actual_stop,9300.0,305.989323,,,no matching Table 10 value transcribed

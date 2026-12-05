@@ -1,0 +1,6 @@
+phase,total_applied_load_kN,t1_model_deflection_magnitude_mm,active_state,reported_t1_segment_slope_kN_per_mm,source_basis
+P1,1200.0,9.110925518183889,I_elastic,131.71,published phase total
+P2,2400.0,18.221851036367777,I_elastic,131.71,published phase total
+P3,4800.0,70.83279226853949,II_cracked,23.82,published phase total
+P4,7200.0,171.5884597748367,II_cracked,23.82,published phase total
+P5_actual_stop,9300.0,305.9893233948439,III_post_failure,8.4,actual stop load; 9600 kN planned
